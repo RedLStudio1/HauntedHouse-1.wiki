@@ -1,0 +1,3 @@
+Welcome to the HauntedHouse-1 wiki!
+
+We will be opening beta soon just wanted to tell you guys to give us tips wiki update coming soon...
